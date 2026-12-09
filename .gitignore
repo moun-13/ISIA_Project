@@ -1,0 +1,18 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.vscode/
+.pytest_cache/
+
+# Dataset CEDAR : conserver localement
+datasets/**/raw/
+*.db
+
+# Résultats et modèles générés
+results/*
+!results/.gitkeep
+*.pt
+*.pth
+*.onnx
+
+.DS_Store
