@@ -16,3 +16,4 @@ results/*
 *.onnx
 
 .DS_Store
+datasets/**/patches/
