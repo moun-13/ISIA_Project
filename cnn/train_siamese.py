@@ -19,17 +19,10 @@ EPOCHS = 2
 TRAIN_PER_CLASS = 5000
 LEARNING_RATE = 0.001
 
-MODEL_PATH = Path(
-    "/content/drive/MyDrive/ISIA_Project/checkpoints/siamese_checkpoint.pth"
-)
+ROOT = Path(__file__).resolve().parents[1]
 
 CSV_PATH = ROOT / "datasets" / "CEDAR" / "pairs_informative.csv"
-
-MODEL_PATH = Path(
-    "/content/drive/MyDrive/ISIA_Project/checkpoints/"
-    "siamese_informative_checkpoint.pth"
-)
-
+MODEL_PATH = Path("/content/drive/MyDrive/ISIA_Project/checkpoints/siamese_informative_checkpoint.pth")
 
 DEVICE = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
