@@ -1,19 +1,27 @@
-﻿.venv/
+﻿# Python environment
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# VS Code
 .vscode/
-.pytest_cache/
 
-# Dataset CEDAR : conserver localement
-datasets/**/raw/
-*.db
+# Dataset original
+datasets/CEDAR/raw/
 
-# Résultats et modèles générés
-results/*
-!results/.gitkeep
-*.pt
+# Dataset processed
+datasets/CEDAR/processed/
+datasets/CEDAR/patches/
+
+# Generated files
+results/
+colab_package/
+ISIA_Colab.zip
+
+# Trained models
 *.pth
-*.onnx
+*.pt
+*.npz
 
-.DS_Store
-datasets/**/patches/
+# Notebook cache
+.ipynb_checkpoints/
